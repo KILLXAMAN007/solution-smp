@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090d">
+  <title>Solution SMP | Minecraft Server</title>
+  <style>
+    :root{--bg:#09090d;--panel:#121218;--red:#ff3038;--red2:#b80e20;--text:#f7f7fb;--muted:#aaaab6}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 50% -15%,#471018 0,transparent 43%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+    .brand{font-weight:900;letter-spacing:.5px;font-size:20px}.brand span{color:var(--red)}
+    nav{display:flex;gap:28px;color:#d0cdd3;font-size:14px}
+    nav a:hover{color:var(--red)}
+    .hero{min-height:620px;display:grid;place-items:center;text-align:center;padding:80px 0 90px;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:#d20c2020;filter:blur(80px);z-index:-1}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #ff303855;background:#ff303812;color:#ff777d;border-radius:99px;padding:9px 15px;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    .dot{width:7px;height:7px;background:#ff3038;border-radius:50%;box-shadow:0 0 12px #ff3038}
+    h1{font-size:clamp(48px,9vw,92px);line-height:.98;margin:27px 0 18px;font-weight:1000;letter-spacing:-4px}
+    h1 span{color:var(--red);text-shadow:0 0 35px #ff303844}
+    .sub{max-width:620px;margin:0 auto;color:var(--muted);font-size:17px;line-height:1.7}
+    .actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:34px}
+    .btn{border:1px solid #ffffff24;border-radius:9px;padding:14px 22px;font-weight:800;font-size:14px;cursor:pointer;transition:.2s}
+    .primary{background:linear-gradient(135deg,var(--red),var(--red2));border:0;box-shadow:0 9px 30px #e21a2935}
+    .btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
+    .ipbox{margin:30px auto 0;width:min(430px,100%);padding:15px 18px;background:#111116;border:1px solid #ffffff18;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .iplabel{font-size:10px;color:#888894;letter-spacing:1.8px;font-weight:800;text-align:left}.ip{font-weight:800;letter-spacing:.5px;margin-top:4px}
+    .copy{background:#2a1015;border:1px solid #ff303855;color:#ff777d;border-radius:7px;padding:10px 13px;font-weight:800;cursor:pointer}
+    section{padding:76px 0}
+    .section-head{text-align:center;margin-bottom:38px}
+    .kicker{color:var(--red);font-size:11px;font-weight:900;letter-spacing:2.5px;text-transform:uppercase}
+    h2{font-size:clamp(30px,5vw,43px);margin:10px 0;font-weight:950;letter-spacing:-1.5px}
+    .section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{background:linear-gradient(145deg,#17171f,#101015);border:1px solid #ffffff12;border-radius:14px;padding:25px;min-height:180px}
+    .ico{width:43px;height:43px;display:grid;place-items:center;background:#ff303818;border:1px solid #ff303833;border-radius:11px;font-size:21px}
+    .card h3{margin:18px 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
+    .join{background:linear-gradient(120deg,#310d14,#160d12 60%,#250b10);border:1px solid #ff303833;border-radius:18px;padding:48px 25px;text-align:center}
+    .join p{color:#c1adb1;margin:0 auto 23px;max-width:560px;line-height:1.7}
+    footer{border-top:1px solid #ffffff12;padding:25px 0;color:#777783;font-size:13px}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:700px){nav{gap:13px;font-size:12px}.cards{grid-template-columns:1fr}header{height:66px}.hero{min-height:570px;padding:65px 0}h1{letter-spacing:-2px}.sub{font-size:15px}section{padding:58px 0}}
+    @media(max-width:420px){nav a:nth-child(3){display:none}.wrap{width:min(100% - 28px,1100px)}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#">SOLUTION<span> SMP</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#features">Features</a><a href="#join">Join</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> MINECRAFT MULTIPLAYER</div>
+        <h1>WELCOME TO<br><span>SOLUTION SMP</span></h1>
+        <p class="sub">Your next Minecraft adventure starts here. Jump in, explore the world, build something amazing, and make every moment count.</p>
+        <div class="actions">
+          <a class="btn primary" href="#join">PLAY NOW</a>
+          <a class="btn" href="#features">EXPLORE SERVER</a>
+        </div>
+        <div class="ipbox">
+          <div><div class="iplabel">SERVER ADDRESS</div><div class="ip" id="serverIp">solutionsmp.mcsh.gg</div></div>
+          <button class="copy" id="copyBtn" type="button">COPY IP</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">THE EXPERIENCE</div><h2>MAKE YOUR STORY</h2><p>There is always something new to discover.</p></div>
+        <div class="cards">
+          <article class="card"><div class="ico">⚔️</div><h3>Adventure</h3><p>Set out, explore new places, and create your own Minecraft journey.</p></article>
+          <article class="card"><div class="ico">🏡</div><h3>Build & Create</h3><p>Turn your ideas into builds and make a place you can call your own.</p></article>
+          <article class="card"><div class="ico">🤝</div><h3>Play Together</h3><p>Meet other players, team up, and make memories in the world.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="join">
+      <div class="wrap">
+        <div class="join">
+          <div class="kicker">YOUR ADVENTURE AWAITS</div>
+          <h2>READY TO JOIN?</h2>
+          <p>Open Minecraft, add the server address below, and join Solution SMP.</p>
+          <div class="actions"><button class="btn primary" id="joinCopy" type="button">COPY SERVER IP</button></div>
+          <div class="ip" style="margin-top:17px">solutionsmp.mcsh.gg</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><span>© <span id="year"></span> Solution SMP</span><span>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span></div></footer>
+  <script>
+    const ip = 'solutionsmp.mcsh.gg';
+    async function copyIp(button){
+      try {
+        await navigator.clipboard.writeText(ip);
+        button.textContent = 'COPIED!';
+        setTimeout(() => button.textContent = button.id === 'joinCopy' ? 'COPY SERVER IP' : 'COPY IP', 1600);
+      } catch(e) {
+        window.prompt('Copy the server IP:', ip);
+      }
+    }
+    document.getElementById('copyBtn').addEventListener('click', e => copyIp(e.currentTarget));
+    document.getElementById('joinCopy').addEventListener('click', e => copyIp(e.currentTarget));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
